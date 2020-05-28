@@ -1,1 +1,1 @@
-Welcome to the Homework wiki!
+Welcome to the COVID19 BOT
